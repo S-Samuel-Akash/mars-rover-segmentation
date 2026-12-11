@@ -1,0 +1,8 @@
+﻿venv/
+data/
+ai4mars-dataset-merged-0.6/
+New folder/
+models/*.pth
+__pycache__/
+*.pyc
+.vscode/
